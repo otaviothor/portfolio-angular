@@ -1,0 +1,9 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.page-container {
+  width: min(100% - 2rem, 42rem);
+  margin-inline: auto;
+}
